@@ -27,7 +27,7 @@ Asset Management Company.
 
 ### investor_id
 
-Type: Integer
+Type: Integers
 
 Description:
 Unique investor identifier.
